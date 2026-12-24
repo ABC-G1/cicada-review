@@ -1,0 +1,34 @@
+{
+  "name": "dsh-review-on-turn",
+  "version": "1.0.0",
+  "description": "DSH plugin that reminds the main model at turn end about code-related changes and leaves the review decision to it (remind-only; never dispatches reviewers).",
+  "main": "index.js",
+  "type": "commonjs",
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE",
+    "verify.cjs",
+    "verify-delimiter.cjs",
+    "docs/COMPATIBILITY.md"
+  ],
+  "scripts": {
+    "test": "node verify.cjs && node verify-delimiter.cjs",
+    "test:review": "node verify.cjs",
+    "test:delimiter": "node verify-delimiter.cjs"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "code-review",
+    "turn",
+    "reminder",
+    "cordis"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.4.0-alpha.1"
+  }
+}

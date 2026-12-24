@@ -1,0 +1,36 @@
+{
+  "name": "cicada-review-core",
+  "version": "0.1.0",
+  "description": "Host-agnostic, zero-dependency auto-review reminder framework: track code changes, batch by session+turn, emit structured reminders and review prompts, never dispatch or block reviews.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "index.cjs",
+  "exports": {
+    ".": "./index.cjs",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "cicada-review": "./bin/cicada-review.cjs"
+  },
+  "files": [
+    "index.cjs",
+    "bin",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "code-review",
+    "agent",
+    "automation",
+    "review-gate",
+    "zero-dependency",
+    "llm-agent"
+  ]
+}
